@@ -1,0 +1,6 @@
+{
+  "name": "MAMO أوراقي",
+  "description": "100% offline-first smart document manager, multi-page scanner, Arabic/English OCR, PDF Studio, and multi-tier local LiteRT-LM AI center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

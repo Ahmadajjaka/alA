@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_navy">#101C32</color>
+    <color name="midnight_blue">#172945</color>
+    <color name="cyan_accent">#43C6DB</color>
+    <color name="subtle_silver">#B9C4D2</color>
+    <color name="soft_gray">#F3F5F8</color>
+    <color name="white">#FFFFFF</color>
+</resources>
